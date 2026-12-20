@@ -1,5 +1,7 @@
 # macOS on KVM with an NVIDIA GPU passed through, running the NullMoth driver
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A complete, self-contained guide: from enabling IOMMU in firmware to a macOS 15 guest
 where a real NVIDIA GPU drives the display and provides Metal 3.
 
@@ -4201,6 +4203,13 @@ Disk Utility -> erase the 1 TiB "sata" disk as APFS -> install macOS.
 
 EOF
 ```
+
+---
+
+## License
+
+This repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE),
+copyright (c) 2026 AP1028. See [LICENSE](LICENSE) for the full terms.
 
 ---
 
